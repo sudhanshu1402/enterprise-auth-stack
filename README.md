@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sudhanshu1402/enterprise-auth-stack/main/assets/hero.svg" width="100%" alt="enterprise-auth-stack as a blueprint: browser to Express and Passport, which reads the tenant&#x27;s IdP config from Secrets Manager on every request, talks to the tenant IdP, and issues a 1 hour internal JWT. When the IdP rotates its cert, the very next login works. Spec: Admin maps to admin, else member; duplicate SCIM user returns 409; rate limits 600 and 300 per 15 minutes." />
+<a href="https://sudhanshu1402.github.io/#demo/enterprise-auth-stack"><picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="enterprise-auth-stack · Which role does a user get? Try the interactive demo."></picture></a>
 
 [![CI](https://github.com/sudhanshu1402/enterprise-auth-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/sudhanshu1402/enterprise-auth-stack/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
