@@ -6,9 +6,11 @@
 
 </div>
 
-SAML assertions become one internal JWT, SCIM provisions users, and each tenant's IdP config comes from Secrets Manager per request so a rotated cert never sits behind a stale cache.
+# SAML sign-in and SCIM provisioning
 
-Single-process reference implementation, not a hosted product. The store is in-memory; swap it for a database to run this for real.
+What happens when a tenant rotates its signing certificate? This reference implementation [loads tenant configuration](src/secrets.ts) on each request. That trades a Secrets Manager lookup for fresh configuration at sign-in.
+
+SAML handles authentication. [SCIM routes](src/routes/scim.ts) manage the user lifecycle. The demo stores users in memory, so restarting the process clears them.
 
 ## Architecture
 
